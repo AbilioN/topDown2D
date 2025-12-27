@@ -1,0 +1,4 @@
+repository "My project/FarmingRpg@4673045120752@cloud"
+  path "/"
+    br "/main"
+    co "/main"
